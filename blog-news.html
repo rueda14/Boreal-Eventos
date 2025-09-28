@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curiosidades</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style type="text/css">
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0e0d13;
+            color: white;
+
+            /* Fundo geral */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0e0d13;
+            color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Conteúdo */
+        .content {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .content h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            color:#a313da;
+            margin-bottom: 10px;
+        }
+
+        .content h3 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin-bottom: 25px;
+            color: #ccc;
+        }
+
+        /* Texto inicial */
+        .content p {
+            text-align: justify;
+            line-height: 1.6;
+        }
+
+        /* Cards */
+        .card {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: #1c1c24;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 16px #a313da;
+        }
+
+        .card img {
+            width: 220px;
+            border-radius: 10px;
+        }
+
+        .card p {
+            font-size: 1rem;
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        /* Links dentro do texto */
+        .card a {
+            color: #a313da;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Rodapé */
+        .footer {
+            background-color: #111;
+            color: #aaa;
+            text-align: center;
+            font-size: 0.8rem;
+            padding: 10px;
+            margin-top: 30px;
+        }
+
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img src="imagens/aurora_boreal.png" alt="logo_boreal" class="logotipo">
+        <div class="titulo">
+            <h1> Boreal Eventos</h1>
+            <h2 class="slogan" style="text-align: center;">A magia da música que ilumina sua celebração</h2> 
+        </div>    
+    </header>
+        
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="about.html">Sobre</a></li>
+            <li><a href="blog-news.html">Curiosidades</a></li>
+            <li><a href="gallery.html">Galeria</a></li>
+            <li><a href="services-products.html">Serviços</a></li>
+            <li><a href="contacts.html">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <section class="content"> 
+        <h2>Música ao Vivo em Casamentos e Eventos:</h2>
+        <h3>Detalhes que Fazem a Diferença!</h3>
+
+        <p>A música é a alma de qualquer celebração. Em casamentos e eventos corporativos, ela não apenas embala os momentos mais marcantes, mas também cria memórias afetivas que permanecem para sempre.</p>
+        <p>Separamos algumas curiosidades e dicas sobre como a música ao vivo pode valorizar cada etapa de uma cerimônia ou festa.</p>
+        
+        <div class="card">
+            <img src="imagens/blog-news/padrinhos.jpg" alt="Padrinhos">
+            <p>Quer deixar a saída dos padrinhos mais animada e espontânea? Descubra como!
+                <a href="padrinhos.html">Saiba mais!</a>
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="imagens/blog-news/daminhas.jpeg" alt="Daminhas">
+            <p>Transforme a entrada das daminhas em um momento inesquecível! Veja como a música pode ajudar a criar o clima perfeito.
+                <a href="daminhas.html">Saiba mais!</a>
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="imagens/blog-news/instrumentacao.jpeg" alt="Instrumentação">
+            <p>Cada instrumento tem o poder de emocionar! Saiba como escolher os melhores sons para o seu evento.
+                <a href="instrumentacao.html">Saiba mais!</a>
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="imagens/blog-news/instrumentos-musicais.jpg" alt="Função dos Instrumentos">
+            <p>Descubra o papel de cada instrumento e como eles fazem a magia acontecer na sua festa!
+                <a href="funcao_instrumento.html">Saiba mais!</a>
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="imagens/blog-news/local.jpeg" alt="Acústica do local">
+            <p>A acústica do seu evento faz toda a diferença! Aprenda como ajustar o som para qualquer espaço.
+                <a href="local_som.html">Saiba mais!</a>
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="imagens/blog-news/roteiro.jpeg" alt="Roteiro de Casamento">
+            <p>Cada cerimônia tem sua identidade musical. Veja como a religião pode moldar a trilha sonora do seu grande dia!
+                <a href="roteiro_casamento.html">Saiba mais!</a>
+            </p>
+        </div>
+    </section>
+
+
+    <footer class="footer"><p>&copy; 2025 Boreal Eventos. Todos os direitos reservados</p></footer>
+</body>
+</html>

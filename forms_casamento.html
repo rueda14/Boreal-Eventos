@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Cerimônia</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style type="text/css">
+
+        .dados_pessoais{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .contratante-1{
+            display: flex;
+            align-items: center;
+            gap: 13px;
+        }
+
+        .fieldset_titulo{
+            border: 2px solid #a313da;
+        }
+
+        .fieldset_titulo > legend{
+            font-family: 'Montserrat', sans-serif;
+            font-size: 20px;
+            font-weight: bold;
+            gap: 10px;
+        }
+
+        .dados_local{
+            display:flex ;
+            justify-content: flex-start;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-left: 5px;
+
+        }
+
+        .dados_local-2linha{
+            display: flex;
+            justify-content: space-between;
+            gap: 60px;
+            margin-left: 5px;
+            
+
+                        
+        }
+
+        .checkbox-grid{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 colunas */
+            gap: 8px 16px; /* espaçamento entre linhas e colunas */
+            margin-left: 5px;
+
+        }
+
+        .qtd-casais{
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            margin-left: 5px;
+        }
+
+        .lista-musicas{
+            display: flex;
+            flex-direction: column;
+            row-gap: 2px;
+            margin-left: 5px;
+
+            
+        }
+
+        .lista-musicas h4{
+            margin-bottom: 0px;
+        }
+
+        
+        .obs_check_box_nao-sei{
+            display: flex;
+            justify-content:flex-start;
+            align-items: center;
+            row-gap: 20px;
+            column-gap: 110px;
+            /*background-color: aqua; */
+            margin-top: 0px;
+            padding-top: 0px;
+            
+        }
+
+        .obs_check_box_nao-sei p{
+            font-size: 12px;
+        }
+         
+        .roteiro-entradas{
+            display: flex;
+            flex-direction: column;
+            row-gap: 5px;
+            margin-top: 20px;
+            align-items: flex-start;
+            
+        }
+        
+        .roteiro-entradas input[type="text"]{
+            width: 1000px;                  /* defina o tamanho desejado */
+            max-width: 100%;                /* não estoura em telas pequenas */
+            box-sizing: border-box;
+            
+        }
+
+        .botoes{
+            display: flex;
+            column-gap: 15px;
+            justify-content: flex-start;
+        }
+       
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img src="imagens/aurora_boreal.png" alt="logo_boreal" class="logotipo">
+        <div class="titulo">
+            <h1> Boreal Eventos</h1>
+            <h2 class="slogan" style="text-align: center;">A magia da música que ilumina sua celebração</h2> 
+        </div>    
+    </header>
+        
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="about.html">Sobre</a></li>
+            <li><a href="blog-news.html">Curiosidades</a></li>
+            <li><a href="gallery.html">Galeria</a></li>
+            <li><a href="services-products.html">Serviços</a></li>
+            <li><a href="contacts.html">Contatos</a></li>
+        </ul>
+    </nav>
+
+    
+    <section class="content" style="text-align: justify"> <h2>Formulário para Orçamento - Casamento</h2>
+        <!-- 
+        <p>Para que possamos preparar uma proposta personalizada e alinhada ao estilo de vocês, convidamos o casal a preencher este formulário com alguns dados básicos sobre a cerimônia e suas preferências musicais. Essas informações nos ajudam a criar uma estimativa de orçamento inicial, que servirá como ponto de partida para nossa conversa. Reforçamos que essa estimativa não gera nenhum compromisso: todos os detalhes finais serão definidos com calma em nossa entrevista, onde teremos a alegria de conhecer melhor a história de vocês e transformar sua celebração em um momento único.</p>
+
+        -->
+    </section>
+
+    <form method="get">
+    
+        <fieldset class="fieldset_titulo">
+                <legend>Dados pessoais dos contratantes</legend>
+                <div class="dados_pessoais">
+                    <div class="contratante-1">    
+                        <label>Nome do primeiro contratante</label>
+                        <input type="text" name="nome" placeholder="Informe o nome completo" size="40" maxlength="40">
+                        <label>E-mail</label>
+                        <input type="email" name="email" placeholder="Informe seu email" size="40" maxlength="40">
+                        <label>Telefone</label>
+                        <input type="tel" name="tel" placeholder="Informe o telefone">
+                        <br>
+                    </div>  
+                    <br>  
+                    <div class="contratante-1">    
+                        <label>Nome do segundo contratante</label>
+                        <input type="text" name="nome" placeholder="Informe o nome completo" size="40" maxlength="40">
+                        <label>E-mail</label>
+                        <input type="email" name="email" placeholder="Informe seu email" size="40" maxlength="40">
+                        <label>Telefone</label>
+                        <input type="tel" name="tel" placeholder="Informe o telefone">
+                        <br>
+                    </div>
+                </div>    
+        </fieldset>
+        <br><br><br>
+
+        <fieldset class="fieldset_titulo">
+                <legend>Informações sobre o local</legend>
+                <div class="dados_local">
+                    <div class="contratante-1">    
+                        <label>Nome da Igreja/Salão/Chácara</label>
+                        <input type="text" name="local_nome" placeholder="Nome do Local" size="40" maxlength="40">
+
+                        <label>Endereço do Local</label>
+                        <input type="text" name="endereco" placeholder="Informe endereço completo" size="60" maxlength="40">
+
+                        
+                    </div>  
+                    
+                    <div class="dados_local-2linha"> 
+                        
+                        <div class="ratio-local">
+                            <input type="radio" id="aberto" name="aberto-fechado">
+                            <label for="Masculino">Local Aberto</label>
+                            <input type="radio" id="fechado" name="aberto-fechado">
+                            <label for="Feminino" >Local Fechado</label>               
+                        
+                        </div>
+                        
+                        <div class="data_evento">
+                            <label> Data do Evento</label>
+                            <input type="date" name="Data" >
+                        </div>
+                        
+                        <div class="hora">
+                            <label for="hora">Selecione o horário de início:</label>
+                            <input type="time" id="hora" name="hora">
+                        </div>
+                        
+                    </div>
+                </div>    
+        </fieldset>
+        <br><br><br>
+
+        <fieldset class="fieldset_titulo">
+            <legend> Instrumentos musicais que mais emocionam</legend>
+            <div class="checkbox-grid">
+                <label><input type="checkbox" name="instrumento" value="piano"> Piano</label>
+                <label><input type="checkbox" name="instrumento" value="violino"> Violino</label>
+                <label><input type="checkbox" name="instrumento" value="violoncello"> Violoncello</label>
+                <label><input type="checkbox" name="instrumento" value="voz"> Voz</label>
+                <label><input type="checkbox" name="instrumento" value="saxofone"> Saxofone</label>
+                <label><input type="checkbox" name="instrumento" value="nao_sei"> Não sei ainda</label>
+                <label><input type="checkbox" name="instrumento" value="percussao"> Percussão/Bateria</label>
+                <label><input type="checkbox" name="instrumento" value="flauta"> Flauta</label>
+            </div>
+        </fieldset>
+        <br><br><br>
+
+        <fieldset class="fieldset_titulo">
+            <legend> Na hora da cerimônia</legend>
+            <div class="qtd-casais">
+                <label>Quantos casais de padrinhos/madrinhas no total?</label>
+                <input type="number" name="txt_padrinhos" size="5" step="1" min="0">
+                
+            </div> <br>
+
+            <div class="lista-musicas">
+                <h4>Quais músicas mais combinam com o momento de voces?</h4>
+                    <div class="obs_check_box_nao-sei">
+                        <p>Observação: Os campos abaixos são apenas sugestões de momentos, mas vocês podem personalizar como quiser</p>
+            
+                            <div class="checkbox_nao-sei">
+                                <input type="checkbox">
+                                <label>Não escolhi as músicas ainda</label>
+                            </div>                  
+                    </div>
+            
+            
+                <div class="roteiro-entradas">
+            
+                    <label>Entrada do Noivo</label>
+                    <input type="text" name="musica1" placeholder="Informe o nome da música" size="40" maxlength="40">  
+
+                    <label>Entrada dos Pais</label>
+                    <input type="text" name="musica2" placeholder="Informe o nome da música" size="40" maxlength="40">  
+
+                    <label>Entrada dos Padrinhos</label>
+                    <input type="text" name="musica3" placeholder="Informe o nome da música" size="40" maxlength="40">  
+
+                    <label>Entrada da Noiva</label>
+                    <input type="text" name="musica4" placeholder="Informe o nome da música" size="40" maxlength="40">  
+
+                    <label>Entrada das Alianças</label>
+                    <input type="text" name="musica5" placeholder="Informe o nome da música" size="40" maxlength="40">  
+
+                    <label>Assinatura da Ata (Com efeito civil)</label>
+                    <input type="text" name="musica6" placeholder="Informe o nome da música" size="40" maxlength="40">  
+
+                    <label>Beijo Nupcial</label>
+                    <input type="text" name="musica7" placeholder="Informe o nome da música" size="40" maxlength="40">  
+
+                    <label>Cumprimentos 1</label>
+                    <input type="text" name="musica8" placeholder="Informe o nome da música" size="40" maxlength="40">  
+
+                    <label>Cumprimentos 2</label>
+                    <input type="text" name="musica9" placeholder="Informe o nome da música" size="40" maxlength="40">
+
+                    <label>Saída dos Noivos</label>
+                    <input type="text" name="musica10" placeholder="Informe o nome da música" size="40" maxlength="40">
+                </div>
+
+            </div> <br><br>
+
+            <div class="botoes">
+                <input type="submit" name="submit" value="Enviar Orçamento">
+                <input type="reset" name="resetar" value="Apagar Tudo">            
+            </div>
+            
+            
+        </fieldset>
+        <br>
+
+    </form>
+
+
+    
+
+
+    <footer class="footer"><p>&copy; 2025 Boreal Eventos. Todos os direitos reservados</p></footer>
+</body>
+</html>

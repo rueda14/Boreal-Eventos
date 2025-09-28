@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatos</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style type="text/css">
+        /* Área de contato */
+.content.contato h2 {
+    font-family: 'Cinzel', serif;
+    color: #a313da;
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.content.contato p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ddd;
+    font-size: 16px;
+}
+
+.form-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+form {
+    flex: 1 1 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #1a1a1a;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+form label {
+    font-weight: 500;
+    color: #a313da;
+}
+
+form input, 
+form textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+form input:focus,
+form textarea:focus {
+    box-shadow: 0 0 5px #a313da;
+}
+
+form button {
+    background-color: #a313da;
+    color: white;
+    font-weight: 600;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #a313da;
+}
+
+.contato-info {
+    flex: 1 1 300px;
+    background-color: #1a1a1a;
+    padding: 25px;
+    border-radius: 10px;
+    color: #ddd;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.contato-info h3 {
+    color: #a313da;
+    margin-bottom: 15px;
+}
+
+.contato-info p {
+    margin: 8px 0;
+}
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img src="imagens/aurora_boreal.png" alt="logo_boreal" class="logotipo">
+        <div class="titulo">
+            <h1> Boreal Eventos</h1>
+            <h2 class="slogan" style="text-align: center;">A magia da música que ilumina sua celebração</h2> 
+        </div>    
+    </header>
+        
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="about.html">Sobre</a></li>
+            <li><a href="blog-news.html">Curiosidades</a></li>
+            <li><a href="gallery.html">Galeria</a></li>
+            <li><a href="services-products.html">Serviços</a></li>
+            <li><a href="contacts.html">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <section class="content contato">
+    <h2>Entre em Contato</h2>
+    <p>Quer transformar sua celebração em um momento inesquecível? Preencha o formulário abaixo ou entre em contato através dos nossos canais e vamos criar juntos a trilha sonora perfeita para o seu grande dia.</p>
+
+    <div class="form-container">
+        <form method="post">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <div class="contato-info">
+            <h3>Nossos Contatos</h3>
+            <p><strong>Email:</strong> contato@borealeventos.com.br</p>
+            <p><strong>Telefone:</strong> (00) 12345-6789</p>
+            <p><strong>Redes Sociais:</strong> @borealeventos</p>
+        </div>
+    </div>
+</section>
+
+    <footer class="footer"><p>&copy; 2025 Boreal Eventos. Todos os direitos reservados</p></footer>
+</body>
+</html>

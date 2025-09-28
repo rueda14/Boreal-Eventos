@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style type="text/css">
+        /* Hero Section com detalhes chamativos */
+        .hero {
+            position: relative;
+            background: url('imagens/home/boreal_piano.png') center/cover no-repeat;
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top:0; left:0; right:0; bottom:0;
+            background-color: rgba(14,13,19,0.6);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            padding: 20px;
+            animation: fadeIn 1.5s ease forwards;
+        }
+
+        .hero-content h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 48px;
+            color: #a313da;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 18px;
+            color: #ddd;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .hero-buttons {
+            margin-bottom: 30px;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #a313da;
+            color: white;
+            font-weight: 600;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-right: 15px;
+            transition: 0.3s;
+        }
+
+        .hero-btn:hover {
+            background-color: #a313da;
+        }
+
+        .hero-btn-outline {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: transparent;
+            border: 2px solid #a313da;
+            color: #a313da;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .hero-btn-outline:hover {
+            background-color: #a313da;
+            color: white;
+        }
+
+        .hero-icons img {
+            width: 50px;
+            margin: 0 10px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Carrossel de fotos simples */
+        .hero-gallery {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 40px 0;
+            overflow-x: auto;
+        }
+
+        .hero-gallery img {
+            width: 300px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .hero-gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Animações */
+        @keyframes fadeIn {
+            from {opacity:0; transform: translateY(30px);}
+            to {opacity:1; transform: translateY(0);}
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0);}
+            50% { transform: translateY(-10px);}
+        }
+
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img src="imagens/aurora_boreal.png" alt="logo_boreal" class="logotipo">
+        <div class="titulo">
+            <h1> Boreal Eventos</h1>
+            <h2 class="slogan" style="text-align: center;">A magia da música que ilumina sua celebração</h2> 
+        </div>    
+    </header>
+        
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="about.html">Sobre</a></li>
+            <li><a href="blog-news.html">Curiosidades</a></li>
+            <li><a href="gallery.html">Galeria</a></li>
+            <li><a href="services-products.html">Serviços</a></li>
+            <li><a href="contacts.html">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1>A magia da música que ilumina sua celebração</h1>
+        <p>Acreditamos que cada celebração merece uma trilha sonora única, criada com delicadeza e emoção. Transforme seu momento em uma experiência inesquecível, unindo leveza, cuidado nos detalhes e personalização que refletem sua história.</p>
+        <div class="hero-buttons">
+            <a href="contacts.html" class="hero-btn">Entre em Contato</a>
+            <a href="services-products.html" class="hero-btn-outline">Nossos Serviços</a>
+        </div>
+        <div class="hero-icons">
+            <img src="imagens/home/icon-nota.png" alt="nota musical">
+            <img src="imagens/home/icon-instrumento.jpg" alt="instrumento musical">
+            <img src="imagens/home/icon-festa.png" alt="celebração">
+        </div>
+    </div>
+</section>
+
+<!-- Opcional: fotos/carrossel abaixo da hero -->
+<section class="hero-gallery">
+    <img src="imagens/home/evento1.png" alt="casamento" />
+    <img src="imagens/home/evento2.png" alt="evento corporativo" />
+    <img src="imagens/home/evento3.png" alt="festa" />
+</section>
+
+
+    <footer class="footer"><p>&copy; 2025 Boreal Eventos. Todos os direitos reservados</p></footer>
+</body>
+</html>

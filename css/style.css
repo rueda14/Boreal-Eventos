@@ -1,0 +1,85 @@
+/*@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');*/
+
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+    /*font-family: 'Montserrat', sans-serif;*/
+    background-color: #0e0d13;
+    color: white;
+}
+
+.header{
+    background-color: #0e0d13;
+    color: white;
+    font-family: 'Cinzel', sans-serif;
+    font-size: 22px;
+    padding: 0px;
+    margin: 0px ;
+    border: 0px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header .logotipo{
+    width: 300px;
+    height: auto;
+    padding: 0px 0px 8px;
+}
+
+.header .slogan{
+    font-size:12px ;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    padding: 0px 0px 5px;
+    margin: 0px;
+    border: 0px;
+}
+
+.titulo{
+    display:flex;
+    flex-direction: column;
+    gap: 0px;
+        
+}
+
+.titulo h1,.titulo.slogan{
+    margin: 0;
+}
+.menu ul{
+    list-style-type: none;
+    text-align: center;
+    background-color: #333;
+    padding: 10px 0;
+    margin: 0;
+}
+
+.menu li{
+
+    display: inline;
+    margin: 0 15px;
+}
+
+.menu a{
+    color: white;
+    font-size: 18px;
+    text-decoration: none; /* retira o sublinhado do hiperlink*/
+    font-family: 'Montserrat', sans-serif;
+    
+}
+
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 2px 0;
+    margin-top: 15px;
+}
+
+.content{
+    margin: 0px 10px;
+    font-family: 'Montserrat', sans-serif;
+}

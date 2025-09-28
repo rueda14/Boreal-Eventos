@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style type="text/css">
+        /* Seção Sobre */
+        .sobre {
+            padding: 40px 10%;
+            line-height: 1.6;
+        }
+
+        .titulo-secao {
+            font-size: 28px;
+            font-family: 'Cinzel', serif;
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .titulo-secao::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: #a313da;
+            margin: 10px auto 0;
+            border-radius: 5px;
+        }
+
+        .bloco {
+            margin-bottom: 40px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            text-align: justify;
+        }
+
+        .bloco img {
+            width: 300px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .bloco img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Alternância das imagens */
+        .imagem-direita {
+            flex-direction: row;
+        }
+
+        .imagem-esquerda {
+            flex-direction: row-reverse;
+        }
+
+        /* Parágrafos mais legíveis */
+        .bloco p {
+            flex: 1;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img src="imagens/aurora_boreal.png" alt="logo_boreal" class="logotipo">
+        <div class="titulo">
+            <h1> Boreal Eventos</h1>
+            <h2 class="slogan" style="text-align: center;">A magia da música que ilumina sua celebração</h2> 
+        </div>    
+    </header>
+        
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="about.html">Sobre</a></li>
+            <li><a href="blog-news.html">Curiosidades</a></li>
+            <li><a href="gallery.html">Galeria</a></li>
+            <li><a href="services-products.html">Serviços</a></li>
+            <li><a href="contacts.html">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <section class="sobre">
+        <h2 class="titulo-secao">A História da Boreal Eventos</h2>
+
+        <div class="bloco">
+            <p>A Boreal Eventos nasceu da paixão pela música e do desejo de transformar cerimônias e celebrações em experiências únicas e memoráveis. Formada por músicos com mais de 15 anos de experiência, a empresa reúne profissionais que já atuaram em diversos palcos, trazendo sensibilidade, técnica e um profundo cuidado com cada detalhe sonoro.</p>
+        </div>
+
+        <div class="bloco imagem-direita">
+            <p>             
+                Desde o início, a Boreal Eventos se destacou por oferecer algo além de simples apresentações: cada evento é pensado de forma personalizada, explorando o melhor das combinações de instrumentos e da seleção musical. O objetivo é criar trilhas que dialoguem com a identidade dos anfitriões e a atmosfera da ocasião, seja em cerimônias religiosas ou não, casamentos, eventos corporativos, formaturas, recepções em hotéis ou momentos ecumênicos.
+            </p>
+            <img src="imagens/sobre/eventos.jpg" alt="Cerimônia musical">
+        </div>
+
+        <div class="bloco">
+            <p>Com um repertório amplo e versátil, a Boreal Eventos é especialista em música ambiente, recepção de convidados e sonorização para momentos solenes, sempre prezando pela sofisticação e pelo equilíbrio sonoro. Essa versatilidade garante que cada cliente encontre exatamente a trilha sonora que deseja, do clássico ao contemporâneo, sempre com arranjos bem cuidados e interpretações de alto nível.</p>
+        </div>
+
+        <div class="bloco imagem-esquerda">
+            <img src="imagens/sobre/musica.jpg" alt="Música ao vivo">
+            <p>Mais do que uma empresa de música para eventos, a Boreal Eventos é sinônimo de dedicação, profissionalismo e emoção. Cada apresentação é construída com carinho, respeitando o estilo e os sonhos de cada cliente, para que a música não seja apenas parte da festa, mas um dos elementos que tornam o momento verdadeiramente inesquecível.</p>
+        </div>
+    </section>
+
+    
+ 
+
+    <footer class="footer"><p>&copy; 2025 Boreal Eventos. Todos os direitos reservados</p></footer>
+</body>
+</html>

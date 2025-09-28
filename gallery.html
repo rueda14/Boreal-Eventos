@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <style type="text/css">
+        body {
+            /*font-family: 'Montserrat', sans-serif;*/
+            background-color: #0e0d13;
+            color: white;
+        }
+
+        .galeria-css {
+            position: relative;
+            width: 600px;
+            max-width: 100%;
+            height: 400px; 
+            margin: 30px auto;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(255 255 255 / 0.2);
+            }
+
+        .galeria-css input[type="radio"] {
+            display: none;
+        }
+
+        .galeria-css .slides img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+            top: 0;
+            left: 0;
+            border-radius: 8px;
+        }
+
+            /* Mostra a imagem conforme radio selecionado */
+        #img1:checked ~ .slides img:nth-child(1),
+        #img2:checked ~ .slides img:nth-child(2),
+        #img3:checked ~ .slides img:nth-child(3),
+        #img4:checked ~ .slides img:nth-child(4),
+        #img5:checked ~ .slides img:nth-child(5) {
+            opacity: 1;
+            position: relative;
+        }
+
+            /* Botões de navegação */
+        .nav-btn {
+            position: absolute;
+            top: 50%;
+            width: 40px;
+            height: 40px;
+            background: rgba(255 255 255 / 0.7);
+            color: #333;
+            font-weight: bold;
+            font-size: 30px;
+            line-height: 40px;
+            text-align: center;
+            cursor: pointer;
+            user-select: none;
+            border-radius: 50%;
+            transform: translateY(-50%);
+            transition: background 0.3s ease;
+            z-index: 10;
+            display:none;
+        }
+
+        .nav-btn:hover {
+            background: rgba(255 255 255 / 1);
+        }
+
+        /* Mostrar botões dinamicamente */
+        #img1:checked ~ label[for="img5"].prev,
+        #img1:checked ~ label[for="img2"].next,
+        #img2:checked ~ label[for="img1"].prev,
+        #img2:checked ~ label[for="img3"].next,
+        #img3:checked ~ label[for="img2"].prev,
+        #img3:checked ~ label[for="img4"].next,
+        #img4:checked ~ label[for="img3"].prev,
+        #img4:checked ~ label[for="img5"].next,
+        #img5:checked ~ label[for="img4"].prev,
+        #img5:checked ~ label[for="img1"].next {
+            display: block;
+        }
+
+        .nav-btn.prev {
+            left: 10px;
+        }
+
+        .nav-btn.next {
+            right: 10px;
+        }
+
+        @media (max-width: 1000px) {
+            .galeria-css {
+                height: auto;
+                aspect-ratio: 3 / 2;
+            }
+
+            .galeria-css .slides img {
+                height: auto;
+                aspect-ratio: 3 / 2;
+            }
+
+            .nav-btn {
+                width: 30px;
+                height: 30px;
+                font-size: 24px;
+                line-height: 30px;
+            }
+    }
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img src="imagens/aurora_boreal.png" alt="logo_boreal" class="logotipo">
+        <div class="titulo">
+            <h1 style="font-weight: bold; font-size: 45px;"> Boreal Eventos</h1>
+            <h2 class="slogan" style="text-align: center;">A magia da música que ilumina sua celebração</h2> 
+        </div>    
+    </header>
+        
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="about.html">Sobre</a></li>
+            <li><a href="blog-news.html">Curiosidades</a></li>
+            <li><a href="gallery.html">Galeria</a></li>
+            <li><a href="services-products.html">Serviços</a></li>
+            <li><a href="contacts.html">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <section class="content" style="text-align: justify">
+        <h2 class="my-4">Minha Galeria</h2>
+
+        <div class="galeria-css">
+        <!-- Radio buttons -->
+        <input type="radio" name="slide" id="img1" checked>
+        <input type="radio" name="slide" id="img2">
+        <input type="radio" name="slide" id="img3">
+        <input type="radio" name="slide" id="img4">
+        <input type="radio" name="slide" id="img5">
+
+        <!-- Imagens -->
+        <div class="slides">
+            <img src="imagens/galeria/foto1.jpg" alt="Imagem 1">
+            <img src="imagens/galeria/foto2.jpg" alt="Imagem 2">
+            <img src="imagens/galeria/foto3.jpg" alt="Imagem 3">
+            <img src="imagens/galeria/foto4.jpg" alt="Imagem 4">
+            <img src="imagens/galeria/foto5.jpg" alt="Imagem 5">
+        </div>
+
+        <!-- Botões de navegação -->
+        <label for="img5" class="nav-btn prev">&#10094;</label>
+        <label for="img2" class="nav-btn next">&#10095;</label>
+
+        <label for="img1" class="nav-btn prev">&#10094;</label>
+        <label for="img3" class="nav-btn next">&#10095;</label>
+
+        <label for="img2" class="nav-btn prev">&#10094;</label>
+        <label for="img4" class="nav-btn next">&#10095;</label>
+
+        <label for="img3" class="nav-btn prev">&#10094;</label>
+        <label for="img5" class="nav-btn next">&#10095;</label>
+
+        <label for="img4" class="nav-btn prev">&#10094;</label>
+        <label for="img1" class="nav-btn next">&#10095;</label>
+        </div>
+    </section>
+
+    <footer class="footer"><p>&copy; 2025 Boreal Eventos. Todos os direitos reservados</p></footer>
+</body>
+</html>
